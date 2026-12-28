@@ -13,14 +13,6 @@ const shows = [
   },
   */
   {
-    date: "11",
-    month: "DEZ",
-    city: "São Paulo",
-    state: "SP",
-    url: "https://olhaoingresso.showare.com.br/Default.aspx?display=list&filter=none&eventid=2137&websaleschannelkey=internetmh",
-    platform: "Olha o Ingresso",
-  },
-  {
     date: "23",
     month: "ABR",
     city: "Fortaleza",
@@ -176,7 +168,7 @@ export default function TicketsSection() {
                 textAlign: "right",
               }}
             >
-              Tributo ao RBD<br />Brasil 2026/2027
+              Tributo ao RBD<br />Brasil 2027
             </p>
           </div>
         </div>
